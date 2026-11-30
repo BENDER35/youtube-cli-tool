@@ -35,5 +35,8 @@ jobs:
             echo "::error::Falta el secreto GITLAB_TOKEN"
             exit 1
           fi
+          # Trae todas las ramas y etiquetas: en un push de etiqueta, el checkout
+          # puede no tener las ramas locales y "git push" sin ellas no las envía.
+          git fetch origin "+refs/heads/*:refs/heads/*" "+refs/tags/*:refs/tags/*"
           git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/BENDER_5000/youtube-cli-tool.git"
-          git push gitlab --prune "+refs/heads/*:refs/heads/*" "+refs/tags/*:refs/tags/*"
+          git push gitlab "+refs/heads/*:refs/heads/*" "+refs/tags/*:refs/tags/*"
