@@ -78,3 +78,19 @@ glab api "projects/BENDER_5000%2Fyoutube-cli-tool/remote_mirrors"
 git clone https://github.com/BENDER35/youtube-cli-tool.git
 git clone https://gitlab.com/BENDER_5000/youtube-cli-tool.git
 ```
+
+## Latencia de la sincronizacion
+
+Los *push mirrors* de GitLab no son instantaneos: el cambio puede tardar unos
+minutos en aparecer en GitHub. Si necesitas sincronizar ya, lanza la
+sincronizacion manual:
+
+```bash
+glab api --method POST "projects/BENDER_5000%2Fyoutube-cli-tool/remote_mirrors/4173690/sync"
+```
+
+Tambien puedes empujar directamente a GitLab; el mirror se encarga del resto:
+
+```bash
+git push https://oauth2:$GITLAB_TOKEN@gitlab.com/BENDER_5000/youtube-cli-tool.git main
+```
