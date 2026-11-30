@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Menú interactivo de YouTube Toolkit (crea el entorno virtual si hace falta).
+set -euo pipefail
+
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+if [[ ! -x "$DIR/.venv/bin/python" ]]; then
+  echo "Creando entorno virtual en $DIR/.venv ..." >&2
+  python3 -m venv "$DIR/.venv"
+  "$DIR/.venv/bin/pip" install -q --upgrade pip
+  "$DIR/.venv/bin/pip" install -q -r "$DIR/requirements.txt"
+fi
+
+exec "$DIR/.venv/bin/python" "$DIR/yt_menu.py" "$@"

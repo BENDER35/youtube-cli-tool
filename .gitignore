@@ -1,0 +1,24 @@
+# Credenciales y secretos
+client_secret.json
+token.json
+*.token.json
+client_secret*.json
+!client_secret.example.json
+
+# Entorno y artefactos
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+dist/
+build/
+windows/**/bin/
+windows/**/obj/
+*.user
+*.suo
+
+# Salidas locales
+descargas/
+downloads/
+*.log

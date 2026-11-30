@@ -1,0 +1,38 @@
+# YouTube Toolkit — inicio rápido
+
+## Linux / macOS
+
+```bash
+./yt-menu        # menú interactivo
+./yt --help      # línea de comandos
+./yt auth        # autorizar la cuenta
+```
+
+## Windows
+
+Ejecuta `windows/yt-tool.exe` (o `yt-tool.exe` si usas el paquete win64).
+No hace falta instalar .NET.
+
+## Configuración de Google (una sola vez)
+
+Sigue el tutorial de `docs/`:
+
+- Español: `tutorial-configuracion-youtube.es.docx`
+- English: `tutorial-configuracion-youtube.en.docx`
+- Asturianu: `tutorial-configuracion-youtube.ast.docx`
+
+Resumen: crea un proyecto en Google Cloud, habilita **YouTube Data API v3**,
+configura la pantalla de consentimiento con tu cuenta como usuario de prueba,
+crea una credencial **Aplicación de escritorio** y guarda el JSON como
+`client_secret.json`.
+
+## Si la clave caduca
+
+La aplicación abre automáticamente el panel de credenciales de Google Cloud,
+borra el token antiguo y te ofrece volver a autorizar.
+
+## Documentación
+
+- `docs/README.md` — índice
+- `docs/guia-didactica.es.md` — guía en Markdown
+- `README.md` — información completa del proyecto
