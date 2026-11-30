@@ -153,8 +153,12 @@ No hace falta crear credenciales nuevas: normalmente basta con repetir la autori
 ├── docs/                     Tutoriales DOCX, guías y generadores
 │   └── img/{es,en,ast}/      Ilustraciones
 ├── windows/YtTool/           Código fuente .NET 8 (C#)
+├── .github/workflows/        Espejo automático a GitLab
+├── CHANGELOG.md              Historial de versiones
 └── requirements.txt
 ```
+
+Espejo: <https://gitlab.com/BENDER_5000/youtube-cli-tool> (ver [MIRROR.md](MIRROR.md)).
 
 ## Compilar la versión Windows
 

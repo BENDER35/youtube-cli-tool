@@ -13,7 +13,8 @@ mkdir -p "$STAGE/$NAME/docs" "$STAGE/${NAME}-win64/docs" "$DIST"
 
 # --- Paquete universal ------------------------------------------------------ #
 cd "$ROOT"
-cp README.md README.en.md README.ast.md yt yt-menu yt-menu.cmd yt.py yt_menu.py \
+cp README.md README.en.md README.ast.md CHANGELOG.md MIRROR.md \
+   yt yt-menu yt-menu.cmd yt.py yt_menu.py \
    requirements.txt client_secret.example.json "$STAGE/$NAME/"
 chmod +x "$STAGE/$NAME/yt" "$STAGE/$NAME/yt-menu"
 cp -r locales "$STAGE/$NAME/"

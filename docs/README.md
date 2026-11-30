@@ -39,6 +39,12 @@
 
 > Las imágenes son ilustraciones didácticas; la interfaz de Google puede cambiar con el tiempo.
 
+## Otros documentos
+
+- [Notas de la versión v1.0.0](release-v1.0.0.md)
+- [Historial de cambios](../CHANGELOG.md)
+- [Espejo GitHub ↔ GitLab](../MIRROR.md)
+
 ## Regenerar la documentación
 
 ```bash
