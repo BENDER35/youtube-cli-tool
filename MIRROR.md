@@ -79,18 +79,25 @@ git clone https://github.com/BENDER35/youtube-cli-tool.git
 git clone https://gitlab.com/BENDER_5000/youtube-cli-tool.git
 ```
 
-## Latencia de la sincronizacion
+## Latencia de la sincronización
 
-Los *push mirrors* de GitLab no son instantaneos: el cambio puede tardar unos
-minutos en aparecer en GitHub. Si necesitas sincronizar ya, lanza la
-sincronizacion manual:
+Los *push mirrors* de GitLab no son instantáneos: GitLab tarda **hasta 5
+minutos** en empujar el cambio a GitHub (1 minuto si se activa «Only mirror
+protected branches»). En la prueba de verificación el commit llegó a GitHub a
+los 300 segundos, así que el funcionamiento es el esperado.
+
+Si necesitas sincronizar ya, lanza la sincronización manual:
 
 ```bash
 glab api --method POST "projects/BENDER_5000%2Fyoutube-cli-tool/remote_mirrors/4173690/sync"
 ```
 
-Tambien puedes empujar directamente a GitLab; el mirror se encarga del resto:
+También puedes empujar directamente a GitLab; el mirror se encarga del resto:
 
 ```bash
 git push https://oauth2:$GITLAB_TOKEN@gitlab.com/BENDER_5000/youtube-cli-tool.git main
 ```
+
+Para que el espejo sea inmediato en ambos sentidos, lo habitual es trabajar
+siempre contra GitHub: el workflow de GitHub Actions empuja a GitLab en segundos
+y el push mirror cubre los cambios hechos directamente en GitLab.
