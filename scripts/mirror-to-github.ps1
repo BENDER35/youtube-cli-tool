@@ -14,7 +14,7 @@ function Assert-LastExit {
 }
 
 if (-not $env:GH_TOKEN) { throw "Define GH_TOKEN (secreto/variable local)" }
-if (-not $GithubRepo) { $GithubRepo = "BENDER35/sc_vid_you_sub.git" }
+if (-not $GithubRepo) { $GithubRepo = "BENDER35/youtube-cli-tool.git" }
 
 $url = "https://x-access-token:$($env:GH_TOKEN)@github.com/$GithubRepo"
 $remote = "github-mirror"
